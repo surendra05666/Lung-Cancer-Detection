@@ -1,0 +1,4 @@
+Stage,LesionCount,GoogLeNet_Cells,ViT_Cells,GoogLeNet_MaxLesion_px,ViT_MaxLesion_px,GoogLeNet_Entropy,ViT_Entropy,GoogLeNet_StdDev,ViT_StdDev,GoogLeNet_Accuracy_pct,ViT_Accuracy_pct
+Stage II,2,377,382,260,268,7.4,7.45,68,69.4,94.8,98.4
+Stage III,15,2923,2985,376,385,7.6,7.68,75,76.5,94.2,98.2
+Stage IV,17,8879,9042,1215,1240,7.8,7.92,85,87.8,95.1,98.8
